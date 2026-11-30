@@ -5,6 +5,8 @@ title: Configuration
 
 Similarly to many other libraries, Squirrelly allows you to customize its behavior via options.
 
+Pass options as the third argument to [`render`](./rendering) or [`renderFile`](./file-handling), or change `Sqrl.defaultConfig`. Template data never configures the engine, so only put trusted, application-controlled values in options.
+
 [TypeDoc doc page](https://squirrellyjs.github.io/squirrelly/interfaces/_config_.sqrlconfig.html)
 
 ## List of options
@@ -25,8 +27,7 @@ Similarly to many other libraries, Squirrelly allows you to customize its behavi
 | `tags`          | Template delimiters. [CAVEATS](#delimiter-caveats) |  `[string, string]`   |     `["{{", "}}"]`      |    Yes    |
 | `useWith`       | Use `with(){}` to have data scope as global        |       `boolean`       |       `undefined`       |    No     |
 | `varName`       | Name of data object                                |       `string`        |         `"it"`          |    Yes    |
-| `view cache`    | Overrides `cache`                                  |       `boolean`       |       `undefined`       |    No     |
-| `views`         | Absolute filepath to views directory               |       `string`        |       `undefined`       |    No     |
+| `views`         | Directories to search for included files           |      `string[]`       |       `undefined`       |    No     |
 
 ### Delimiter Caveats
 
